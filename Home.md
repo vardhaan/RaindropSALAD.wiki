@@ -5,7 +5,7 @@
 When you launch Raindrop Salad, this should be the first screen you see:
 
 ![image alt text]
-(RaindropSALAD/images/tutorial/image_0.png)
+(https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_0.png)
 
 From here, you have 3 options:
 
