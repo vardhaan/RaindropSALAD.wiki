@@ -20,15 +20,13 @@ We’ll start with the simplest option.
 
 This should be the screen you encounter when you hit "Log In." 
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_1.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_1.png)
 
 From here, you can register a new profile or you can sign in to an existing profile or you can create/sign in to a profile with Facebook.
 
 Once you created a profile, you can access the profile from the main screen. Your profile will look like this:
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_2.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_2.png)
 
 Once you have played a game and saved it, that game and the points and achievements will show up on this screen. You can also open up any saved game from this screen.
 
@@ -36,20 +34,17 @@ Once you have played a game and saved it, that game and the points and achieveme
 
 If you click on "Load Game", you will be directed to a file chooser in which you choose which game to play, as seen below:
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_3.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_3.png)
 
 Once you double-click and choose a game, that game’s load screen and instructions will pop up:
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_4.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_4.png)
 
 From here, you just need to hit play. Additionally, you could just log in to your profile as well.
 
 This is an example of the screen that will pop up when you hit "Play":
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_5.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_5.png)
 
 These are what each button on the top does:
 
@@ -75,8 +70,7 @@ These are what each button on the top does:
 
 IF you win (big emphasis on the IF), you will get a endgame splash screen that looks something like this:
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_6.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_6.png)
 
 If you die, a similar screen will pop up saying "Game Over." I’m sure you’ll be seeing a lot of that.
 
@@ -86,8 +80,7 @@ Now, onto the most complicated procedure...
 
 Clicking on "New Game" from the original screen will take you to the game authoring environment:
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_7.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_7.png)
 
 
 
@@ -97,13 +90,11 @@ From here, the first thing to do is add new entities. You can either create a ne
 
 
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_8.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_8.png)
 
 After selecting an image for the entity, you can then add actions and properties to the entity:
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_9.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_9.png)
 
 As you can see, components can have values if they need them. 
 
@@ -113,8 +104,7 @@ An action is the effect that happens when another entity (of a certain type or w
 
 The screen for actions looks like this:
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_10.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_10.png)
 
 The process here is to EITHER enter a label you want to target OR an entity type that you want to target. It’s like HTML: entity types are like tags and labels are like classes or ids. 
 
@@ -122,15 +112,13 @@ What’s really cool about this is that you can make a block react to different 
 
 After selecting an entity type OR label, you should choose an action for each side of the block that you want collisions on. Some actions will not require any parameters. For these, you just click on add action. For some other actions, parameters are necessary. For these, you want to enter in values as specified by the box that pops up.  When you click on an action, a little gif will pop up showing you what the action does:
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_11.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_11.png)
 
 After adding your desired actions, you click "Back to Entity." From here you can add more components or create the entity.
 
 After creating the entity, you will be able to select it from the right click menu and click anywhere on the screen to place an entity. 
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_12.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_12.png)
 
 * If you want to change the entity’s position, hold Ctrl and drag the block around.
 
@@ -148,8 +136,7 @@ You can load presets from any game.
 
 1. A player entity needs a KeyInput component: when you click on it, two choice will appear at the bottom, Hero and Non-playable. Select Hero if you want to control the character and Non-playable otherwise. A window will then pop up. You will want to select the Up action, hit the key on the keyboard that you want to cause the player to jump, and then hit add. You should do this step for each key input action. Then, hit close.
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_13.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_13.png)
 
 2. A player also needs a velocity component (which dictates how much it will move even if no keys are pressed). You can set this to any value we like (but we recommend 0).
 
@@ -165,8 +152,7 @@ Okay, so you’ve finished placing all your entities and you know your game is g
 
 WAIT. There are still a few things left to do if you want your game to be REALLY awesome.
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_14.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_14.png)
 
 You should see the above items in the bottom right of the authoring environment.
 
@@ -174,8 +160,7 @@ You should see the above items in the bottom right of the authoring environment.
 
 2. Choose if you want to have an infinite platformer. If you don’t, click None. If you *do* want an infinite platformer, decide if you want a vertical platformer (like Doodlejump) or horizontal platformer (like Flappybird). 
 
-![image alt text]
-(RaindropSALAD/images/tutorial/image_15.png)
+![image alt text](https://github.com/vardhaan/RaindropSALAD/blob/master/images/tutorial/image_15.png)
 
 3. At the top, you should see the above row of images. 
 
